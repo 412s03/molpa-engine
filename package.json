@@ -1,0 +1,19 @@
+{
+  "name": "molpa-engine",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "demo": "node --experimental-strip-types demo.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "8.1.5",
+    "vitest": "4.1.12"
+  }
+}
