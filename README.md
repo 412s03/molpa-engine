@@ -1,0 +1,2 @@
+# molpa-engine
+モルックの得点と手番を管理するTypeScript実装。投球の取り消しやパーティールールをVitestで検証。
