@@ -1,6 +1,6 @@
 # モルパ！｜モルックの得点と手番を管理する TypeScript
 
-[アプリを開く](https://molkky-pocket-rally.lovable.app/) · [採点ロジック](src/molkky.ts) · [テスト](src/molkky.test.ts)
+[アプリを開く](https://molpa.netlify.app/) · [採点ロジック](src/molkky.ts) · [テスト](src/molkky.test.ts)
 
 2チームの点数を砂に書いていたのが、アプリを作ったきっかけです。1本だけ倒したらピンの番号、複数なら倒した本数が得点になります。標準設定では50点を超えると25点に戻るため、足し算だけでは管理できません。
 
